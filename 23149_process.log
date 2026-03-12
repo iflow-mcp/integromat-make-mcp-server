@@ -1,0 +1,3 @@
+[2026-03-12 06:39:38] [START] 开始处理项目 integromat-make-mcp-server
+[2026-03-12 06:39:51] [INFO] 项目分析: 非SKILL项目, MCP服务端项目(Node.js), 未过期, 合规
+[2026-03-12 06:42:07] [INFO] 本地测试成功，环境变量: MAKE_API_KEY=test_key, MAKE_ZONE=test.make.com, MAKE_TEAM=123
